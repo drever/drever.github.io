@@ -7,7 +7,7 @@ description: 'Eine Analyse meines Twitter-Archivs: worauf der Hashtag #elephant 
 ---
 
 Ein Hashtag ist ein Zeichen, und ein Zeichen sollte auf etwas zeigen. Den
-#elephant benutze ich seit 2019. Worauf er eigentlich zeigt, habe ich mit
+[#elephant](https://drever.github.io/posts/2026-worauf-zeigt-der-elephant.html) benutze ich seit 2019. Worauf er eigentlich zeigt, habe ich mit
 Claude an meinem Twitter-Archiv untersucht.
 
 Grundlage sind alle 357 eigenen Tweets mit #elephant oder #elefant, ohne
